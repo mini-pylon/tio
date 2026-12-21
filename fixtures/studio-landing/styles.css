@@ -1,0 +1,157 @@
+/*
+ * Deliberately uniform 14px typographic system:
+ * Hierarchy comes from spacing, luminance contrast, weight, and numeric markers.
+ * Includes a few subtle intentional craft flaws for tio's critique fixture:
+ *  - tight/awkward gap between title and tagline vs wide topbar gap
+ *  - low-contrast footnote & version-note (#4a4e57 on #0e0f12)
+ *  - redundant nested border inside .strip / .strip-inner
+ */
+:root {
+  --bg: #0e0f12;
+  --surface: #14161b;
+  --fg-strong: #f3f4f6;
+  --fg-body: #b8bdc7;
+  --fg-muted: #6f7685;
+  --fg-too-dim: #454952;
+  --hairline: #23262e;
+  --accent: #f06543;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg-body);
+  font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 48px 36px 72px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 56px;
+}
+
+.wordmark {
+  color: var(--fg-strong);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  color: var(--fg-muted);
+  text-decoration: none;
+}
+
+.marker {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.hero {
+  margin-bottom: 52px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fg-strong);
+  margin-bottom: 2px;
+}
+
+.tagline {
+  font-size: 14px;
+  color: var(--fg-body);
+  max-width: 56ch;
+  margin-bottom: 14px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 6px 14px;
+  border: 1px solid var(--hairline);
+}
+
+.btn.primary {
+  background: var(--fg-strong);
+  color: var(--bg);
+  border-color: var(--fg-strong);
+  font-weight: 600;
+}
+
+.btn.secondary {
+  color: var(--fg-strong);
+  background: transparent;
+}
+
+.version-note {
+  color: var(--fg-too-dim);
+  margin-left: 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--hairline);
+  margin-bottom: 44px;
+}
+
+.body {
+  color: var(--fg-body);
+}
+
+.strip {
+  border: 1px solid var(--hairline);
+  padding: 16px;
+  background: var(--surface);
+}
+
+.strip-inner {
+  border: 1px solid var(--hairline);
+  padding: 16px 18px;
+}
+
+.cmd {
+  display: block;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--fg-strong);
+  margin-bottom: 8px;
+}
+
+.footnote {
+  color: var(--fg-too-dim);
+}

@@ -1,0 +1,51 @@
+{
+  "name": "@mini-pylon/tio",
+  "version": "0.1.0",
+  "description": "Zero-dependency terminal UI for design-first multi-agent orchestration, headless subscription runs, and a persistent second-pane review Bench",
+  "license": "MIT",
+  "author": "mini-pylon",
+  "type": "module",
+  "bin": {
+    "tio": "./dist/bin/tio.js"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mini-pylon/tio.git"
+  },
+  "homepage": "https://github.com/mini-pylon/tio#readme",
+  "bugs": {
+    "url": "https://github.com/mini-pylon/tio/issues"
+  },
+  "keywords": [
+    "cli",
+    "tui",
+    "agents",
+    "design-engineering",
+    "claude",
+    "codex",
+    "orchestrator",
+    "rex",
+    "terminal"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "prepack": "npm run build",
+    "start": "node ./bin/tio.ts",
+    "check": "node ./bin/tio.ts --check",
+    "banner:studio": "node ./bin/banner-studio.ts",
+    "spinner:studio": "node ./bin/spinner-studio.ts",
+    "test": "node --test ./src/test/*.test.ts",
+    "eval:tui": "node --test ./src/test/tui-evals.test.ts"
+  }
+}

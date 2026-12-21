@@ -1,0 +1,9 @@
+{
+  "lineHeight": 1.6,
+  "pageMaxWidth": 780,
+  "heroToActionsGap": 14,
+  "sectionGap": 52,
+  "mutedLuminance": 0.48,
+  "markerAccent": "#f06543",
+  "showOuterStripBorder": true
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+doppler.yaml
+.DS_Store
+.plank/
+.env
+.env.*
+*.log
+*.tsbuildinfo

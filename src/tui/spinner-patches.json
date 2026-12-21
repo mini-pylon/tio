@@ -1,0 +1,281 @@
+{
+  "activePatchId": "scanner-darkly",
+  "patches": [
+    {
+      "id": "prism-wave",
+      "label": "prism wave",
+      "config": {
+        "style": "prism-wave",
+        "paletteName": "studio prism",
+        "stops": [
+          [
+            244,
+            184,
+            96
+          ],
+          [
+            234,
+            114,
+            98
+          ],
+          [
+            160,
+            126,
+            234
+          ],
+          [
+            96,
+            196,
+            238
+          ]
+        ],
+        "accent": [
+          255,
+          214,
+          102
+        ],
+        "width": 14,
+        "height": 2,
+        "speed": 2,
+        "trail": 5,
+        "easing": "bounce",
+        "direction": "forward",
+        "density": 1,
+        "labelStyle": "shimmer"
+      }
+    },
+    {
+      "id": "vermilion-scanner",
+      "label": "vermilion scanner",
+      "config": {
+        "style": "scanner",
+        "paletteName": "pearl + vermilion",
+        "stops": [
+          [
+            247,
+            247,
+            249
+          ],
+          [
+            208,
+            214,
+            224
+          ],
+          [
+            138,
+            149,
+            168
+          ]
+        ],
+        "accent": [
+          255,
+          110,
+          74
+        ],
+        "width": 8,
+        "height": 1,
+        "speed": 1.25,
+        "trail": 4,
+        "easing": "sine",
+        "direction": "ping-pong",
+        "density": 2,
+        "labelStyle": "shimmer"
+      }
+    },
+    {
+      "id": "micro-3d",
+      "label": "micro 3d prism",
+      "config": {
+        "style": "micro-prism",
+        "paletteName": "studio prism",
+        "stops": [
+          [
+            244,
+            184,
+            96
+          ],
+          [
+            234,
+            114,
+            98
+          ],
+          [
+            160,
+            126,
+            234
+          ],
+          [
+            96,
+            196,
+            238
+          ]
+        ],
+        "accent": [
+          255,
+          214,
+          102
+        ],
+        "width": 5,
+        "height": 2,
+        "speed": 0.75,
+        "trail": 2,
+        "easing": "linear",
+        "direction": "forward",
+        "density": 3,
+        "labelStyle": "shimmer"
+      }
+    },
+    {
+      "id": "orbit-pearl",
+      "label": "orbit pearl",
+      "config": {
+        "style": "orbit-3d",
+        "paletteName": "pearl + cyan",
+        "stops": [
+          [
+            247,
+            247,
+            249
+          ],
+          [
+            204,
+            214,
+            228
+          ],
+          [
+            134,
+            150,
+            174
+          ]
+        ],
+        "accent": [
+          125,
+          228,
+          255
+        ],
+        "width": 6,
+        "height": 1,
+        "speed": 1,
+        "trail": 3,
+        "easing": "linear",
+        "direction": "forward",
+        "density": 2,
+        "labelStyle": "muted"
+      }
+    },
+    {
+      "id": "quiet-braille",
+      "label": "quiet braille",
+      "config": {
+        "style": "braille-comet",
+        "paletteName": "monochrome",
+        "stops": [
+          [
+            250,
+            250,
+            252
+          ],
+          [
+            196,
+            200,
+            208
+          ],
+          [
+            118,
+            124,
+            136
+          ]
+        ],
+        "accent": [
+          255,
+          255,
+          255
+        ],
+        "width": 3,
+        "height": 1,
+        "speed": 1,
+        "trail": 2,
+        "easing": "linear",
+        "direction": "forward",
+        "density": 3,
+        "labelStyle": "muted"
+      }
+    },
+    {
+      "id": "ghostly-activity",
+      "label": "ghostly-activity",
+      "config": {
+        "style": "prism-wave",
+        "paletteName": "monochrome",
+        "stops": [
+          [
+            250,
+            250,
+            252
+          ],
+          [
+            196,
+            200,
+            208
+          ],
+          [
+            118,
+            124,
+            136
+          ]
+        ],
+        "accent": [
+          255,
+          255,
+          255
+        ],
+        "width": 6,
+        "height": 2,
+        "speed": 2,
+        "trail": 5,
+        "easing": "linear",
+        "direction": "forward",
+        "density": 4,
+        "labelStyle": "shimmer"
+      }
+    },
+    {
+      "id": "scanner-darkly",
+      "label": "scanner-darkly",
+      "config": {
+        "style": "scanner",
+        "paletteName": "monochrome",
+        "stops": [
+          [
+            250,
+            250,
+            252
+          ],
+          [
+            196,
+            200,
+            208
+          ],
+          [
+            118,
+            124,
+            136
+          ]
+        ],
+        "accent": [
+          255,
+          255,
+          255
+        ],
+        "width": 6,
+        "height": 1,
+        "speed": 1.25,
+        "trail": 4,
+        "easing": "linear",
+        "direction": "ping-pong",
+        "density": 1,
+        "labelStyle": "bright"
+      }
+    }
+  ]
+}

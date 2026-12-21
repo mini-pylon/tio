@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Signal — Quiet Design Telemetry</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <span class="wordmark">signal</span>
+        <nav class="nav">
+          <a href="#checks">01 checks</a>
+          <a href="#grammar">02 grammar</a>
+          <a href="#changelog">03 log</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <p class="marker">00 / overview</p>
+        <h1 class="title">Signal</h1>
+        <p class="tagline">Continuous visual regression and layout checks for design-led teams.</p>
+        <div class="actions">
+          <a class="btn primary" href="#start">Install CLI</a>
+          <a class="btn secondary" href="#docs">Read spec</a>
+          <span class="version-note">v0.4 · macOS &amp; Linux · zero config</span>
+        </div>
+      </section>
+
+      <section class="grid" id="checks">
+        <article class="cell">
+          <p class="marker">01 / contrast</p>
+          <p class="body">Measures perceptual contrast across every interactive state, catching faded muted labels before release.</p>
+        </article>
+        <article class="cell">
+          <p class="marker">02 / rhythm</p>
+          <p class="body">Audits vertical spacing cadence and alignment across breakpoints without enforcing generic templates.</p>
+        </article>
+        <article class="cell">
+          <p class="marker">03 / overflow</p>
+          <p class="body">Detects clipped labels, broken wrapping, and unintended scrollbars across narrow panes and viewports.</p>
+        </article>
+      </section>
+
+      <section class="strip" id="grammar">
+        <div class="strip-inner">
+          <p class="marker">04 / install</p>
+          <code class="cmd">npx signal check ./dist --grammar DESIGN.md</code>
+          <p class="footnote">Runs locally in under 1.2s · outputs JSON and annotated captures.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
