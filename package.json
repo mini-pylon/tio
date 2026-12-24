@@ -6,7 +6,7 @@
   "author": "mini-pylon",
   "type": "module",
   "bin": {
-    "tio": "./dist/bin/tio.js"
+    "tio": "dist/bin/tio.js"
   },
   "files": [
     "dist/",
